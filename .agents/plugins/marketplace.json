@@ -1,7 +1,7 @@
 {
   "name": "acedatacloud-suno",
   "interface": {
-    "displayName": "Suno by Ace Data Cloud"
+    "displayName": "Suno"
   },
   "plugins": [
     {
