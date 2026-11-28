@@ -3,7 +3,7 @@ name: suno
 description: Use Suno through Ace Data Cloud for music generation, custom lyrics, song extension and covers, or retrieve an existing Suno task. This is an independent service plugin, not a general chat model provider.
 ---
 
-# Suno by Ace Data Cloud
+# Suno
 
 Use the plugin's `suno` MCP tools. Do not fall back to another provider/model or silently submit a second request.
 
