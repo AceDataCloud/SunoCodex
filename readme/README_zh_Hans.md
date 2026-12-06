@@ -1,5 +1,7 @@
 # Codex 的 Suno
 
+> **Suno 的新版 ChatGPT / Codex 插件**由 Ace Data Cloud 在 SunoMCP 维护。请从服务发行页下载 ZIP，单独安装新版并连接 Ace 账号。历史标签保留原有 Skill 和 token 配置。 [新版发行页](https://github.com/AceDataCloud/SunoMCP/releases/tag/openai-ace-suno-2026.1207.1) · [下载插件 ZIP](https://github.com/AceDataCloud/SunoMCP/releases/download/openai-ace-suno-2026.1207.1/ace-suno-2026.1207.1.zip) · [使用说明](https://github.com/AceDataCloud/SunoMCP/tree/main/openai)
+
 通过 Ace Data Cloud 在 Codex 使用音乐生成、歌词、续写与翻唱。这是独立服务插件，复用现有托管 MCP；不冒充服务品牌或 OpenAI 官方插件。
 
 [English](../README.md) · [注册/登录](https://platform.acedata.cloud/?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocodex_readme_register_zh) · [价格](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=sunocodex_readme_pricing_zh)
